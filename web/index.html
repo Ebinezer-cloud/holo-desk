@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>HoloDesk</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><b class="logo">HOLO<span>DESK</span></b><i id="status">Ready</i>
+<button id="bCam">Start hand tracking</button><button id="bMic">Start voice</button>
+<button id="bOS" title="Gestures move your real mouse">Real mouse: OFF</button><button id="bDwell" title="Hold the cursor still to click">Hover click: OFF</button><time id="clock"></time></header>
+<main id="desk"></main>
+<nav id="dock"></nav>
+<div id="cam" hidden><video id="video" playsinline muted></video><canvas id="overlay" width="320" height="240"></canvas><em id="gesture">No hand</em></div>
+<div id="cursor" hidden></div>
+<script src="vendor/hands.js"></script><script src="app.js"></script><script src="gestures.js"></script>
+</body></html>
