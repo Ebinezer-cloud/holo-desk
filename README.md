@@ -24,7 +24,7 @@ HoloDesk is a desktop workspace that lets you interact with your computer using 
   - Interactive desktop with movable windows.
   - Minimise and close panels.
   - Dock for quick access to built-in tools.
-  - Live digital clock.
+  - Live digital clock
 
 - **File Manager**
   - Browse folders and drives.
